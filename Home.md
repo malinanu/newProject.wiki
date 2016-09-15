@@ -4,6 +4,8 @@
 
 ## battleships ##
 
+![](images/battleship_game.png)
+
 ------
 
 # Overview of the gameplay #
